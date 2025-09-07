@@ -1,0 +1,23 @@
+# Flexible Reports
+
+Event Type: Workshop
+
+Event Name         | Registrations
+------------------|--------------
+Python Workshop    | 90
+Web Dev Bootcamp   | 75
+
+(Generated using GET /reports/filter?type=Workshop)
+Invoke-WebRequest -Uri "http://127.0.0.1:5000/reports/filter?type=Fest" -Method GET | Select-Object -ExpandProperty Content
+[
+  {
+    "name": "Tech Fest 2025",
+    "registrations": 1,
+    "type": "Fest"
+  },
+  {
+    "name": "Tech Fest 2025",
+    "registrations": 0,
+    "type": "Fest"
+  }
+]

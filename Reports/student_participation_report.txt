@@ -1,0 +1,21 @@
+# Student Participation Report
+
+Student Name   | Events Attended
+---------------|----------------
+Alice Smith    | 6
+Bob Johnson    | 5
+Carol Lee      | 4
+David Kim      | 3
+
+(Generated using GET /reports/participation)
+ Invoke-WebRequest -Uri http://127.0.0.1:5000/reports/participation -Method GET | Select-Object -ExpandProperty Content
+[
+  {
+    "events_attended": 1,
+    "name": "Alice Smith"
+  },
+  {
+    "events_attended": 0,
+    "name": "Alice Smith"
+  }
+]

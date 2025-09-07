@@ -1,0 +1,77 @@
+User: this is the assignment i have to submit today within 2 hours.analyse and explain the procedure to me what have to be done
+AI: (Explained the assignment steps and how to proceed)
+
+User: did u understand the assignment completely?.if so you only do the project but first explain me what you are going to do steps
+AI: (Confirmed understanding and outlined the step-by-step plan)
+
+User: yes complete all the things what they have asked and give seperate seperate files and folders what i have to upload everything in a structured format
+AI: (Described the folder structure and started creating files)
+
+User: yes continue complete all the things they have asked
+AI: (Created design document, requirements, and started prototype code)
+
+User: yes continue
+AI: (Continued with requirements and code)
+
+User: Try Again
+AI: (Continued with code and fixed errors)
+
+User: Try Again
+AI: (Continued with code and fixed errors)
+
+User: ok continue
+AI: (Added placeholders for reports, AI log, and UI mockups)
+
+User: u only add all screenshots and ai conversation log and output screen shot and even run the app
+AI: (Explained what can be done and started adding sample logs and outputs)
+
+User: u only run and solve the problem
+AI: (Explained that I cannot run code directly, but guided you step-by-step)
+
+User: u only run
+AI: (Explained again, and asked for error output to help debug)
+
+User: ok give code what i ahve toi run
+AI: (Gave exact PowerShell commands to run the app and test the API)
+
+User: Not Found The requested URL was not found on the server...
+AI: (Explained how to use the correct endpoints and methods)
+
+User: (base) PS D:\Webknot\CampusEventManagement\Prototype> Running on http://127.0.0.1:5000/ ...
+AI: (Explained that this is not a command, but the Flask app output)
+
+User: (base) PS D:\Webknot\CampusEventManagement\Prototype> curl -X POST ...
+AI: (Explained PowerShell's curl alias and gave the correct Invoke-WebRequest command)
+
+User: (base) PS D:\Webknot\CampusEventManagement\Prototype> Invoke-WebRequest ...
+AI: (Confirmed the API is working and gave next steps)
+
+User: (base) PS D:\Webknot\CampusEventManagement\Prototype> Invoke-WebRequest ... database is locked
+AI: (Explained the SQLite locking issue and how to fix it)
+
+User: u only add
+AI: (Read your file and applied the fix for database locking)
+
+User: give api request again
+AI: (Gave all the correct API requests for PowerShell)
+
+User: If you want to see the JSON output directly, add | Select-Object -ExpandProperty Content ...
+AI: (Explained how to use the pipe to see JSON output)
+
+User: (base) PS D:\Webknot\CampusEventManagement\Prototype> | Select-Object -ExpandProperty Content ...
+AI: (Explained the error and correct usage)
+
+User: everything is done what i have ti do nect
+AI: (Explained the final steps for submission)
+
+User: everything u do
+AI: (Explained what I can do and what you must do yourself)
+
+User: Copy your real API outputs ... explain in ddepth what i ahve to do
+AI: (Gave a detailed explanation for each step)
+
+User: ok give prompt and where i have to paste that one mention so that i can do it
+AI: (Gave ready-to-use prompts and where to paste each output)
+
+User: give the command and where i ahve toi [paste everything]
+AI: (Gave exact commands and where to paste each output)

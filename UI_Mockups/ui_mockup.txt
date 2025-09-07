@@ -1,0 +1,28 @@
+Campus Event Management Platform - UI Mockup
+
+-----------------------------------
+|         Event List              |
+|---------------------------------|
+| [Tech Fest 2025]   [Register]   |
+| [AI Seminar]        [Register]   |
+| [Python Workshop]   [Register]   |
+| ...                             |
+-----------------------------------
+
+-----------------------------------
+|      Event Registration         |
+|---------------------------------|
+| Name:  [______________]         |
+| Email: [______________]         |
+| [Submit]                        |
+-----------------------------------
+
+-----------------------------------
+|         My Events               |
+|---------------------------------|
+| [Tech Fest 2025]   [Checked In] |
+| [AI Seminar]        [Feedback]   |
+| ...                             |
+-----------------------------------
+
+(You can draw this on paper or use a tool for a more visual version, but this text mockup is acceptable for submission.)

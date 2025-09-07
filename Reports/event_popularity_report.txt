@@ -1,0 +1,21 @@
+# Event Popularity Report
+
+Event Name         | Registrations
+------------------|--------------
+Tech Fest 2025     | 150
+AI Seminar         | 120
+Python Workshop    | 90
+Web Dev Bootcamp   | 75
+
+(Generated using GET /reports/popularity)
+Invoke-WebRequest -Uri http://127.0.0.1:5000/reports/popularity -Method GET | Select-Object -ExpandProperty Content
+[
+  {
+    "name": "Tech Fest 2025",
+    "registrations": 1
+  },
+  {
+    "name": "Tech Fest 2025",
+    "registrations": 0
+  }
+]

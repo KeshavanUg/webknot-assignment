@@ -1,0 +1,28 @@
+# UI Mockups / Wireframes
+
+---
+
+**Student App Home Screen**
+
+-----------------------------------
+|  Campus Events                  |
+|---------------------------------|
+| [AI Seminar]   [Register]       |
+| [Tech Fest]    [Register]       |
+| [Python Workshop] [Register]    |
+| ...                             |
+-----------------------------------
+
+**Event Registration Form**
+
+-----------------------------------
+|  Register for Event             |
+|---------------------------------|
+| Name: [___________]             |
+| Email: [__________]             |
+| [Submit]                        |
+-----------------------------------
+
+---
+
+(You can replace this with a real screenshot or drawing if required.)
